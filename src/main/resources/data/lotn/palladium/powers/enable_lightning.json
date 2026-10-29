@@ -1,0 +1,60 @@
+{
+  "name": "enable_lightning",
+  "background": "minecraft:textures/block/copper_block.png",
+  "icon": "minecraft:lightning_rod",
+  "gui_display_type": "tree",
+  "abilities": {
+    "enable_lightning": {
+      "type": "palladium:command",
+      "icon": "minecraft:command_block",
+      "title": "Master of Lightning",
+      "bar_color": "light_gray",
+      "hidden": false,
+      "hidden_in_bar": false,
+      "list_index": -1,
+      "gui_position": "null",
+      "gui_frame_type": "task",
+      "description": "null",
+      "first_tick_commands": [],
+      "last_tick_commands": [],
+      "commands": [
+        "superpower add lotn:lightning @a"
+      ],
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:held",
+            "cooldown": 0,
+            "key_type": "key_bind",
+            "needs_empty_hand": false
+          }
+        ]
+      }
+    },
+    "disable": {
+      "type": "palladium:command",
+      "icon": "minecraft:command_block",
+      "title": "null",
+      "bar_color": "light_gray",
+      "hidden": true,
+      "hidden_in_bar": false,
+      "list_index": -1,
+      "gui_position": "null",
+      "gui_frame_type": "task",
+      "description": "null",
+      "first_tick_commands": [],
+      "last_tick_commands": [],
+      "commands": [
+        "superpower remove lotn:enable_lightning @a"
+      ],
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:ability_enabled",
+            "ability": "enable_lightning"
+          }
+        ]
+      }
+    }
+  }
+}

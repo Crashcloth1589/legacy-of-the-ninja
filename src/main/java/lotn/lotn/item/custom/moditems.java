@@ -1,0 +1,37 @@
+package lotn.lotn.item.custom;
+
+import lotn.lotn.lotn;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.SwordItem;
+import net.minecraft.world.item.Tiers;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
+
+public class moditems {
+    public static final DeferredRegister<Item> ITEMS =
+            DeferredRegister.create(ForgeRegistries.ITEMS, lotn.MOD_ID);
+
+    public static final RegistryObject<Item> EMPTY_INK_WELL = ITEMS.register("empty_ink_well",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> INK_WELL_0 = ITEMS.register("ink_well_0",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> INK_WELL_1 = ITEMS.register("ink_well_1",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> INK_WELL_2 = ITEMS.register("ink_well_2",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> NINJA_HANDLE = ITEMS.register("ninja_handle",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> SPINJITZU_SCROLL = ITEMS.register("spinjitzu_scroll",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> IRON_KATANA = ITEMS.register("iron_katana",
+            () -> new SwordItem(Tiers.IRON,3,-1.6f, new Item.Properties()));
+
+
+
+    public static void register(IEventBus eventBus) {
+        ITEMS.register(eventBus);
+    }
+
+}

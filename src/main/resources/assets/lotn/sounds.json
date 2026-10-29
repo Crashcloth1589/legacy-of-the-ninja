@@ -1,0 +1,32 @@
+{
+  "lightning": {
+    "subtitle": "sounds.lotn.lightning",
+    "sounds": [
+      "lotn:lightning"
+    ]
+  },
+  "lightning_beam_loop": {
+    "subtitle": "sounds.lotn.lightning_beam_loop",
+    "sounds": [
+      "lotn:lightning_beam_loop"
+    ]
+  },
+  "spinjitzu_loop": {
+    "subtitle": "sounds.lotn.spinjitzu_loop",
+    "sounds": [
+      "lotn:spinjitzu_loop"
+    ]
+  },
+  "spinjitzu_end": {
+    "subtitle": "sounds.lotn.spinjitzu_end",
+    "sounds": [
+      "lotn:spinjitzu_end"
+    ]
+  },
+    "spinjitzu_start": {
+      "subtitle": "sounds.lotn.spinjitzu_start",
+      "sounds": [
+        "lotn:spinjitzu_start"
+      ]
+    }
+}

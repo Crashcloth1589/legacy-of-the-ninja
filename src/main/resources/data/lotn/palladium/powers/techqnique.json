@@ -1,0 +1,117 @@
+{
+  "name": "Spinjitzu",
+  "background": "minecraft:textures/block/red_wool.png",
+  "icon": "minecraft:apple",
+  "gui_display_type": "tree",
+  "abilities": {
+    "spinjitzu_start": {
+      "type": "palladium:player_animation",
+      "icon": "lotn:textures/icons/icon_spin.png",
+      "bar_color": "light_gray",
+      "hidden": false,
+      "hidden_in_bar": false,
+      "list_index": -1,
+      "animation": "lotn:animation.whip_around",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:activation",
+            "cooldown": 0,
+            "ticks": 13,
+            "key_type": "key_bind",
+            "needs_empty_hand": false,
+            "allow_scrolling_when_crouching": true
+          }
+        ]
+      }
+    },
+    "sound": {
+      "type": "palladium:command",
+      "icon": "minecraft:command_block",
+      "title": "null",
+      "bar_color": "light_gray",
+      "hidden": true,
+      "hidden_in_bar": true,
+      "list_index": -1,
+      "gui_position": "null",
+      "gui_frame_type": "task",
+      "description": "null",
+      "first_tick_commands": [],
+      "last_tick_commands": [],
+      "commands": [
+        "playsound lotn:spinjitzu_start voice @a ~ ~ ~"
+      ],
+      "conditions": {
+        "enabling":[
+          {
+            "type": "palladium:ability_first_tick",
+            "power": "null",
+            "ability": "spinjitzu_start"
+          }
+        ]
+      }
+    },
+    "spinjitzu_command": {
+      "type": "palladium:command",
+      "icon": "minecraft:command_block",
+      "title": "null",
+      "bar_color": "light_gray",
+      "hidden": false,
+      "hidden_in_bar": false,
+      "list_index": -1,
+      "gui_position": "null",
+      "gui_frame_type": "task",
+      "description": "null",
+      "first_tick_commands": [],
+      "last_tick_commands": [],
+      "commands": [
+        "superpower add lotn:spinjitzu @a",
+        "superpower remove lotn:techqnique @a"
+      ],
+      "conditions": {
+        "enabling":[
+          {
+            "type": "palladium:ability_last_tick",
+            "power": "null",
+            "ability": "spinjitzu_start"
+          }
+        ]
+      }
+    },
+    "render_layer2": {
+      "type": "palladium:render_layer",
+      "render_layer": "lotn:spinjitzu_start",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:ability_enabled",
+            "ability": "spinjitzu_start"
+          }
+        ]
+      }
+    },
+    "animation_extend_arm2": {
+      "type": "geckolib:render_layer_animation",
+      "icon": "minecraft:blaze_rod",
+      "title": "null",
+      "bar_color": "light_gray",
+      "hidden": true,
+      "hidden_in_bar": true,
+      "list_index": -1,
+      "gui_position": "null",
+      "gui_frame_type": "task",
+      "description": "null",
+      "render_layer": "lotn:spinjitzu_start",
+      "controller": "looping_controller",
+      "animation_trigger": "animation",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:ability_enabled",
+            "ability": "spinjitzu_start"
+          }
+        ]
+      }
+    }
+  }
+}

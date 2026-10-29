@@ -1,0 +1,68 @@
+{
+  "name": "test_colour",
+  "background": "minecraft:textures/block/copper_block.png",
+  "icon": "minecraft:lightning_rod",
+  "gui_display_type": "tree",
+  "abilities": {
+    "spinjitzu": {
+      "type": "lotn:aoe",
+      "icon": "lotn:textures/icons/icon_spin.png",
+      "title": "Spinjitzu",
+      "bar_color": "light_gray",
+      "hidden": false,
+      "hidden_in_bar": false,
+      "list_index": -1,
+      "gui_position": "null",
+      "gui_frame_type": "task",
+      "description": "spin my boy",
+      "radius": "1.5",
+      "damage": "5",
+      "knockback": "1",
+      "vertical_knockback": "0",
+      "damage_type": "cactus",
+      "conditions": {
+        "enabling": [
+          {    "type": "palladium:held",
+            "cooldown": 0,
+            "key_type": "key_bind",
+            "needs_empty_hand": false}
+        ]
+      }
+    },
+    "render_layer": {
+      "type": "palladium:render_layer",
+      "render_layer": "lotn:spinjitzu",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:ability_enabled",
+            "ability": "spinjitzu"
+          }
+        ]
+      }
+    },
+    "spinjitzu_spinning": {
+      "type": "geckolib:render_layer_animation",
+      "icon": "minecraft:blaze_rod",
+      "title": "null",
+      "bar_color": "light_gray",
+      "hidden": true,
+      "hidden_in_bar": true,
+      "list_index": -1,
+      "gui_position": "null",
+      "gui_frame_type": "task",
+      "description": "null",
+      "render_layer": "lotn:spinjitzu",
+      "controller": "looping",
+      "animation_trigger": "animation",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:ability_enabled",
+            "ability": "render_layer"
+          }
+        ]
+      }
+    }
+  }
+}
