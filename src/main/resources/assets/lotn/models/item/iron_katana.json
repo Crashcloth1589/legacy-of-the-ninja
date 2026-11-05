@@ -1,7 +1,18 @@
 {
   "parent": "minecraft:item/handheld",
-  "loader": "forge:seperate_transforms",
+  "loader": "forge:separate_transforms",
   "base":{
     "parent": "lotn:item/iron_katana_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "lotn:items/iron_katana_icon"
+    },
+    "ground": {
+      "parent": "lotn:items/iron_katana_icon"
+    },
+    "fixed": {
+      "parent": "lotn:items/iron_katana_icon"
+    }
   }
 }

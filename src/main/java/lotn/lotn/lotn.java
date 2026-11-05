@@ -2,6 +2,7 @@ package lotn.lotn;
 
 import com.mojang.logging.LogUtils;
 import lotn.lotn.block.ModBlocks;
+import lotn.lotn.datagen.DataGenerators;
 import lotn.lotn.item.custom.ModCreativeModeTabs;
 import lotn.lotn.item.custom.moditems;
 import lotn.lotn.power.ability.LotnAbilities;
@@ -47,6 +48,7 @@ public class lotn {
         moditems.register(modEventBus);
 
         ModBlocks.register(modEventBus);
+
 
         LotnAbilities.init();
 

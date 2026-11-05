@@ -26,7 +26,7 @@ public class moditems {
     public static final RegistryObject<Item> SPINJITZU_SCROLL = ITEMS.register("spinjitzu_scroll",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> IRON_KATANA = ITEMS.register("iron_katana",
-            () -> new SwordItem(Tiers.IRON,3,-1.6f, new Item.Properties()));
+            () -> new SwordItem(Tiers.IRON,2,-2f, new Item.Properties()));
 
 
 
