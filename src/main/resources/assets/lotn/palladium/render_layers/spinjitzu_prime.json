@@ -8,6 +8,11 @@
       "name": "looping",
       "transition_tick_time": 0,
       "animation": "animation.spinjitzu_spin"
+    },
+    {
+      "name": "looping_controller",
+      "transition_tick_time": 0,
+      "animation": "animation.spinjitzu.rise"
     }
   ],
   "bones": {

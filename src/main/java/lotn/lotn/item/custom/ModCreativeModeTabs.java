@@ -25,6 +25,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(moditems.INK_WELL_2.get());
                         pOutput.accept(moditems.SPINJITZU_SCROLL.get());
                         pOutput.accept(moditems.IRON_KATANA.get());
+                        pOutput.accept(moditems.IRON_SCYTHE_3D.get());
                     })
                     .build());
 

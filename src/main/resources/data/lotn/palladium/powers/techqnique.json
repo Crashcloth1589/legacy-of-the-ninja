@@ -80,7 +80,7 @@
     },
     "render_layer2": {
       "type": "palladium:render_layer",
-      "render_layer": "lotn:spinjitzu_start",
+      "render_layer": "lotn:spinjitzu_prime",
       "conditions": {
         "enabling": [
           {
@@ -101,7 +101,7 @@
       "gui_position": "null",
       "gui_frame_type": "task",
       "description": "null",
-      "render_layer": "lotn:spinjitzu_start",
+      "render_layer": "lotn:spinjitzu_prime",
       "controller": "looping_controller",
       "animation_trigger": "animation",
       "conditions": {

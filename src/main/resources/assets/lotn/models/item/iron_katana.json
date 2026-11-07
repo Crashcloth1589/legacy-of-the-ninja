@@ -6,13 +6,13 @@
   },
   "perspectives": {
     "gui": {
-      "parent": "lotn:items/iron_katana_icon"
+      "parent": "lotn:item/iron_katana_icon"
     },
     "ground": {
-      "parent": "lotn:items/iron_katana_icon"
+      "parent": "lotn:item/iron_katana_icon"
     },
     "fixed": {
-      "parent": "lotn:items/iron_katana_icon"
+      "parent": "lotn:item/iron_katana_icon"
     }
   }
 }

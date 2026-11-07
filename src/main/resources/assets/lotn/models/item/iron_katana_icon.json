@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "lotn:item/iron_katana_2d"
+    "layer0": "lotn:item/iron_katana_icon"
   }
 }

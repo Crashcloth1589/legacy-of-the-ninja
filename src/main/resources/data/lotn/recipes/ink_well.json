@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "lotn:empty_ink_well"
+    },
+    "X": {
+      "item": "minecraft:ink_sac"
+    }
+  },
+  "pattern": [
+    "X#"
+  ],
+  "result": {
+    "item": "lotn:ink_well_0"
+  }
+}

@@ -27,6 +27,8 @@ public class moditems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> IRON_KATANA = ITEMS.register("iron_katana",
             () -> new SwordItem(Tiers.IRON,2,-2f, new Item.Properties()));
+    public static final RegistryObject<Item> IRON_SCYTHE_3D = ITEMS.register("iron_scythe_3d",
+            () -> new SwordItem(Tiers.IRON,3,-3f, new Item.Properties()));
 
 
 
