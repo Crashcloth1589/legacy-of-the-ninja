@@ -3,11 +3,14 @@ package lotn.lotn;
 import com.mojang.logging.LogUtils;
 import lotn.lotn.block.ModBlocks;
 import lotn.lotn.datagen.DataGenerators;
+import lotn.lotn.entity.ModEntities;
 import lotn.lotn.item.custom.ModCreativeModeTabs;
 import lotn.lotn.item.custom.moditems;
 import lotn.lotn.power.ability.LotnAbilities;
 import lotn.lotn.sound.ModSounds;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
@@ -48,6 +51,8 @@ public class lotn {
         moditems.register(modEventBus);
 
         ModBlocks.register(modEventBus);
+
+        ModEntities.register(modEventBus);
 
 
         LotnAbilities.init();
@@ -96,9 +101,9 @@ public class lotn {
 
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
-            // Some client setup code
-            LOGGER.info("HELLO FROM CLIENT SETUP");
-            LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+
+            EntityRenderers.register(ModEntities.SHURIKEN_PROJECTILE_ENTITY.get(), ThrownItemRenderer::new);
+
         }
     }
 }

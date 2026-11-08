@@ -1,9 +1,7 @@
 package lotn.lotn.item.custom;
 
 import lotn.lotn.lotn;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.SwordItem;
-import net.minecraft.world.item.Tiers;
+import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -29,6 +27,8 @@ public class moditems {
             () -> new SwordItem(Tiers.IRON,2,-2f, new Item.Properties()));
     public static final RegistryObject<Item> IRON_SCYTHE_3D = ITEMS.register("iron_scythe_3d",
             () -> new SwordItem(Tiers.IRON,3,-3f, new Item.Properties()));
+    public static final RegistryObject<Item> IRON_SHURIKEN_3D = ITEMS.register("iron_shuriken_3d",
+            () -> new ShurikenItem((new Item.Properties())));
 
 
 
