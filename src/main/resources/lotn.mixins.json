@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "lotn.lotn.mixin",
+  "package": "net.LegacyOfTheNinja.mixin",
   "compatibilityLevel": "JAVA_8",
   "refmap": "lotn.refmap.json",
   "mixins": [
