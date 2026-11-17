@@ -17,7 +17,7 @@ import java.util.function.Supplier;
 
 public enum ModArmorMaterials implements ArmorMaterial {
     GI("gi",26,new int[]{ 5, 7, 5, 4 }, 25,
-            SoundEvents.ARMOR_EQUIP_GENERIC, 1f,0f, () -> Ingredient.of());
+            SoundEvents.ARMOR_EQUIP_GENERIC, 1f,0f, () -> Ingredient.of(moditems.NINJA_FABRIC.get()));
 
     private final String name;
     private final int durabilityMultiplyer;
