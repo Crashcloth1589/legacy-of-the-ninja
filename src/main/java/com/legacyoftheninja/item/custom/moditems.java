@@ -1,5 +1,6 @@
 package com.legacyoftheninja.item.custom;
 
+import com.legacyoftheninja.item.ModArmorMaterials;
 import com.legacyoftheninja.lotn;
 import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -25,6 +26,16 @@ public class moditems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> SPINJITZU_SCROLL = ITEMS.register("spinjitzu_scroll",
             () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> GI_HOOD = ITEMS.register("gi_hood",
+            () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.HELMET, new Item.Properties()));
+    public static final RegistryObject<Item> GI_TORSO = ITEMS.register("gi_torso",
+            () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+    public static final RegistryObject<Item> GI_PANTS = ITEMS.register("gi_pants",
+            () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.LEGGINGS, new Item.Properties()));
+    public static final RegistryObject<Item> GI_BOOTS = ITEMS.register("gi_boots",
+            () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.BOOTS, new Item.Properties()));
+
     public static final RegistryObject<Item> IRON_KATANA = ITEMS.register("iron_katana",
             () -> new SwordItem(Tiers.IRON,2,-2f, new Item.Properties()));
     public static final RegistryObject<Item> IRON_SCYTHE_3D = ITEMS.register("iron_scythe_3d",

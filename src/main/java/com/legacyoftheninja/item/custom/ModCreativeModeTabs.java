@@ -19,6 +19,7 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativetab.lotn"))
                     .displayItems((pParameters, pOutput) -> {
                         pOutput.accept(moditems.NINJA_HANDLE.get());
+                        pOutput.accept(moditems.NINJA_FABRIC.get());
                         pOutput.accept(moditems.EMPTY_INK_WELL.get());
                         pOutput.accept(moditems.INK_WELL_0.get());
                         pOutput.accept(moditems.INK_WELL_1.get());
@@ -27,6 +28,10 @@ public class ModCreativeModeTabs {
                         pOutput.accept(moditems.IRON_KATANA.get());
                         pOutput.accept(moditems.IRON_SCYTHE_3D.get());
                         pOutput.accept(moditems.IRON_SHURIKEN_3D.get());
+                        pOutput.accept(moditems.GI_HOOD.get());
+                        pOutput.accept(moditems.GI_TORSO.get());
+                        pOutput.accept(moditems.GI_PANTS.get());
+                        pOutput.accept(moditems.GI_BOOTS.get());
                     })
                     .build());
 

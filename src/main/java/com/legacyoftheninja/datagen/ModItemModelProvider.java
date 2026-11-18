@@ -23,6 +23,10 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(moditems.INK_WELL_2);
         simpleItem(moditems.NINJA_HANDLE);
         simpleItem(moditems.NINJA_FABRIC);
+        simpleItem(moditems.GI_HOOD);
+        simpleItem(moditems.GI_TORSO);
+        simpleItem(moditems.GI_PANTS);
+        simpleItem(moditems.GI_BOOTS);
         simpleItem(moditems.SPINJITZU_SCROLL);
     }
 
