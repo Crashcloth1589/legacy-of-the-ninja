@@ -113,7 +113,7 @@
       "gui_frame_type": "task",
       "description": "null",
       "time": 4,
-      "arm": "main_arm",
+      "arm": "both",
       "conditions": {
         "enabling": [
           {
@@ -135,7 +135,7 @@
       "gui_position": "null",
       "gui_frame_type": "task",
       "description": "null",
-      "sound": "lotn:lightning_beam_loop",
+      "sound": "lotn:electric_sound",
       "volume": 2,
       "pitch": 1,
       "looping": true,
@@ -163,7 +163,7 @@
       "description": "null",
       "first_tick_commands": [],
       "last_tick_commands": [
-        "stopsound @a * lotn:lightning_beam_loop"
+        "stopsound @a * lotn:electric_sound"
       ],
       "commands": [],
       "conditions": {
@@ -175,26 +175,14 @@
         ]
       }
     },
-    "lightning_arms_render": {
+    "render_layer": {
       "type": "palladium:render_layer",
-      "icon": "minecraft:blaze_rod",
-      "title": "null",
-      "bar_color": "light_gray",
-      "hidden": true,
-      "hidden_in_bar": true,
-      "list_index": -1,
-      "gui_position": "null",
-      "gui_frame_type": "task",
-      "description": "null",
-      "render_layer": "lotn:lightning_arms",
+      "render_layer": "lotn:lightning_fists",
       "conditions": {
         "enabling": [
-          {
-            "type": "palladium:has_power",
-            "power": "lotn:lightning"
-          }
         ]
       }
     }
   }
 }
+

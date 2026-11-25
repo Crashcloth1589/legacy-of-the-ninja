@@ -29,7 +29,9 @@ public class ModCreativeModeTabs {
                         pOutput.accept(moditems.IRON_SCYTHE_3D.get());
                         pOutput.accept(moditems.IRON_SHURIKEN_3D.get());
                         pOutput.accept(moditems.GI_HOOD.get());
+                        pOutput.accept(moditems.GI_HALF_MASK.get());
                         pOutput.accept(moditems.GI_TORSO.get());
+                        pOutput.accept(moditems.GI_TORSO_SLEEVLESS.get());
                         pOutput.accept(moditems.GI_PANTS.get());
                         pOutput.accept(moditems.GI_BOOTS.get());
                     })

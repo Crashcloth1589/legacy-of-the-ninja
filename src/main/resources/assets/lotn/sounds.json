@@ -11,6 +11,24 @@
       "lotn:lightning_beam_loop"
     ]
   },
+  "lightning_beam_start": {
+    "subtitle": "sounds.lotn.lightning_beam_start",
+    "sounds": [
+      "lotn:lightning_beam_start"
+    ]
+  },
+  "lightning_on": {
+    "subtitle": "sounds.lotn.lightning_on",
+    "sounds": [
+      "lotn:lightning_on"
+    ]
+  },
+  "electric_sound": {
+    "subtitle": "sounds.lotn.electric_sound",
+    "sounds": [
+      "lotn:electric_sound"
+    ]
+  },
   "spinjitzu_loop": {
     "subtitle": "sounds.lotn.spinjitzu_loop",
     "sounds": [

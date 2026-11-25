@@ -1,217 +1,217 @@
-[17Nov2026 23:15:38.866] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\jackr\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.23, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, lotn, --all, --output, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\generated\resources, --existing, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\main\resources, --mixin.config, lotn.mixins.json]
-[17Nov2026 23:15:38.873] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.19 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[17Nov2026 23:15:38.984] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
-[17Nov2026 23:15:39.032] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/jackr/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23129!/ Service=ModLauncher Env=CLIENT
-[17Nov2026 23:15:39.292] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.23\103ee0ecf6e5e4a971ee1ae68384e96fd73b097f\javafmllanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[17Nov2026 23:15:39.298] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.23\2531b2da1460bc09c8ec3bf946e641de664b460d\lowcodelanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[17Nov2026 23:15:39.304] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.23\eebf4eae01f6fde63717bb38b77f9b6b1b50f8\mclanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[17Nov2026 23:15:39.309] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.23\ef56cfb608a4356c3f99dd6a4fa81ce33029bcde\fmlcore-1.20.1-47.4.23.jar is missing mods.toml file
-[17Nov2026 23:15:39.576] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: playeranimator. Using Mod File: C:\Users\jackr\.gradle\caches\forge_gradle\deobf_dependencies\dev\kosmx\player-anim\player-animation-lib-forge\1.0.2-rc1+1.20_mapped_parchment_2023.06.26-1.20.1\player-animation-lib-forge-1.0.2-rc1+1.20_mapped_parchment_2023.06.26-1.20.1.jar
-[17Nov2026 23:15:39.576] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: palladiumcore. Using Mod File: C:\Users\jackr\.gradle\caches\forge_gradle\deobf_dependencies\net\threetag\palladiumcore-forge\1.0.1+1.20.1_mapped_parchment_2023.06.26-1.20.1\palladiumcore-forge-1.0.1+1.20.1_mapped_parchment_2023.06.26-1.20.1.jar
-[17Nov2026 23:15:39.576] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
-[17Nov2026 23:15:41.106] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[17Nov2026 23:15:41.119] [main/ERROR] [mixin/]: Mixin config palladiumcore-common.mixins.json does not specify "minVersion" property
-[17Nov2026 23:15:41.121] [main/ERROR] [mixin/]: Mixin config palladiumcore.mixins.json does not specify "minVersion" property
-[17Nov2026 23:15:41.136] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\jackr\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, lotn, --all, --output, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\generated\resources, --existing, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\main\resources]
-[17Nov2026 23:15:41.224] [main/WARN] [mixin/]: Reference map 'lotn.refmap.json' for lotn.mixins.json could not be read. If this is a development environment you can ignore this message
-[17Nov2026 23:15:41.542] [main/INFO] [mixin/]: Remapping refMap rhino-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.544] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.546] [main/INFO] [mixin/]: Remapping refMap architectury-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.546] [main/INFO] [mixin/]: Remapping refMap architectury-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.549] [main/INFO] [mixin/]: Remapping refMap player-animation-lib-minecraft_common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.551] [main/INFO] [mixin/]: Remapping refMap palladiumcore-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.553] [main/INFO] [mixin/]: Remapping refMap palladiumcore-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.554] [main/INFO] [mixin/]: Remapping refMap kubejs-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.556] [main/INFO] [mixin/]: Remapping refMap kubejs-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.557] [main/INFO] [mixin/]: Remapping refMap curios.refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.570] [main/INFO] [mixin/]: Remapping refMap palladium-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:41.570] [main/INFO] [mixin/]: Remapping refMap palladium-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
-[17Nov2026 23:15:42.043] [main/WARN] [mixin/]: Error loading class: mezz/modnametooltip/TooltipEventHandler (java.lang.ClassNotFoundException: mezz.modnametooltip.TooltipEventHandler)
-[17Nov2026 23:15:42.046] [main/WARN] [mixin/]: Error loading class: me/shedaniel/rei/impl/client/ClientHelperImpl (java.lang.ClassNotFoundException: me.shedaniel.rei.impl.client.ClientHelperImpl)
-[17Nov2026 23:15:42.304] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.2.0).
-[17Nov2026 23:15:42.519] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [lotn]
-[17Nov2026 23:15:44.473] [main/WARN] [mixin/]: @Inject(@At("INVOKE_ASSIGN")) Shift.BY=1 on palladiumcore-common.mixins.json:LightningBoltMixin::handler$zbd000$tick exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
-[17Nov2026 23:15:46.747] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
-[17Nov2026 23:15:46.766] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.23 Initialized
-[17Nov2026 23:15:46.958] [modloading-worker-0/INFO] [KubeJS/]: Loaded common.properties
-[17Nov2026 23:15:46.959] [modloading-worker-0/INFO] [KubeJS/]: Loaded dev.properties
-[17Nov2026 23:15:46.981] [modloading-worker-0/WARN] [software.bernie.geckolib.GeckoLib/]: Minecraft.getInstance() was null, could not register reload listeners
-[17Nov2026 23:15:46.982] [modloading-worker-0/INFO] [KubeJS Startup/]: Capturing errors for startup scripts enabled
-[17Nov2026 23:15:46.983] [modloading-worker-0/INFO] [KubeJS/]: Looking for KubeJS plugins...
-[17Nov2026 23:15:46.987] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source kubejs
-[17Nov2026 23:15:47.002] [modloading-worker-0/WARN] [KubeJS/]: Plugin dev.latvian.mods.kubejs.integration.forge.gamestages.GameStagesIntegration does not have required mod gamestages loaded, skipping
-[17Nov2026 23:15:47.004] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source palladium
-[17Nov2026 23:15:47.049] [modloading-worker-0/INFO] [KubeJS/]: Done in 64.23 ms
-[17Nov2026 23:15:47.103] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
-[17Nov2026 23:15:47.104] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
-[17Nov2026 23:15:47.136] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
-[17Nov2026 23:15:47.141] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 4.569 ms
-[17Nov2026 23:15:47.372] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Loading Rhino Minecraft remapper...
-[17Nov2026 23:15:47.374] [modloading-worker-0/INFO] [dev.latvian.mods.rhino.mod.util.RhinoProperties/]: Rhino properties loaded.
-[17Nov2026 23:15:47.376] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Loading mappings for 1.20.1
-[17Nov2026 23:15:47.431] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Done in 0.059 s
-[17Nov2026 23:15:47.667] [modloading-worker-0/INFO] [KubeJS Startup/]: example.js#5: Hello, World! (Loaded startup scripts)
-[17Nov2026 23:15:47.668] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded script startup_scripts:example.js in 0.027 s
-[17Nov2026 23:15:47.670] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded 1/1 KubeJS startup scripts in 0.237 s with 0 errors and 0 warnings
-[17Nov2026 23:15:47.699] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id kubejs:send_data_from_client
-[17Nov2026 23:15:47.700] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:send_data_from_server
-[17Nov2026 23:15:47.701] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:paint
-[17Nov2026 23:15:47.701] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:add_stage
-[17Nov2026 23:15:47.701] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:remove_stage
-[17Nov2026 23:15:47.702] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:sync_stages
-[17Nov2026 23:15:47.702] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id kubejs:first_click
-[17Nov2026 23:15:47.702] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:toast
-[17Nov2026 23:15:47.703] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:reload_startup_scripts
-[17Nov2026 23:15:47.703] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:display_server_errors
-[17Nov2026 23:15:47.703] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:display_client_errors
-[17Nov2026 23:15:47.713] [main/INFO] [net.threetag.palladium.Palladium/]: Starting addonpack initialisation...
-[17Nov2026 23:15:47.721] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:architectury as it's not been marked as an addonpack
-[17Nov2026 23:15:47.722] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.724] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:curios as it's not been marked as an addonpack
-[17Nov2026 23:15:47.724] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.726] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:forge as it's not been marked as an addonpack
-[17Nov2026 23:15:47.726] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.726] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:geckolib as it's not been marked as an addonpack
-[17Nov2026 23:15:47.726] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.726] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:jei as it's not been marked as an addonpack
-[17Nov2026 23:15:47.726] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.726] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:kubejs as it's not been marked as an addonpack
-[17Nov2026 23:15:47.726] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.727] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:lotn as it's not been marked as an addonpack
-[17Nov2026 23:15:47.727] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.727] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:minecraft as it's not been marked as an addonpack
-[17Nov2026 23:15:47.728] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.728] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:mixinextras as it's not been marked as an addonpack
-[17Nov2026 23:15:47.728] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.728] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:palladium as it's not been marked as an addonpack
-[17Nov2026 23:15:47.728] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.728] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:palladiumcore as it's not been marked as an addonpack
-[17Nov2026 23:15:47.728] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.728] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:playeranimator as it's not been marked as an addonpack
-[17Nov2026 23:15:47.728] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.729] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:rhino as it's not been marked as an addonpack
-[17Nov2026 23:15:47.729] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
-[17Nov2026 23:15:47.731] [main/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: architectury-forge-9.2.14_mapped_parchment_2023.06.26-1.20.1.jar, curios-IPQlZkz1_mapped_parchment_2023.06.26-1.20.1.jar, , geckolib-forge-1.20.1-4.8.4_mapped_parchment_2023.06.26-1.20.1.jar, jei-1.20.1-forge-15.20.0.100_mapped_parchment_2023.06.26-1.20.1.jar, kubejs-forge-v2001.6.5-build.26_mapped_parchment_2023.06.26-1.20.1.jar, main, forge-1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1-recomp.jar, mixinextras-forge-0.2.0.jar, palladium-forge-4.5.9+1.20.1_mapped_parchment_2023.06.26-1.20.1.jar, palladiumcore-forge-1.0.1+1.20.1_mapped_parchment_2023.06.26-1.20.1.jar, player-animation-lib-forge-1.0.2-rc1+1.20_mapped_parchment_2023.06.26-1.20.1.jar, rhino-forge-v2101.2.8-build.91_mapped_parchment_2023.06.26-1.20.1.jar
-[17Nov2026 23:15:47.749] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack creative_mode_tab
-[17Nov2026 23:15:47.749] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack armor materials
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack tool tiers
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack block
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack item
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack suit_set
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack particle_type
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack point_of_interest_type
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack villager_profession
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack accessory slots
-[17Nov2026 23:15:47.751] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack accessories
-[17Nov2026 23:15:47.752] [main/INFO] [net.threetag.palladium.Palladium/]: Finished addonpack initialisation!
-[17Nov2026 23:15:47.797] [main/INFO] [KubeJS/]: Skipping minecraft:sound_event registry
-[17Nov2026 23:15:47.807] [main/INFO] [KubeJS/]: Skipping minecraft:fluid registry
-[17Nov2026 23:15:47.811] [main/INFO] [KubeJS/]: Skipping minecraft:block registry
-[17Nov2026 23:15:47.822] [main/INFO] [KubeJS/]: Skipping minecraft:attribute registry
-[17Nov2026 23:15:47.824] [main/INFO] [KubeJS/]: Skipping minecraft:mob_effect registry
-[17Nov2026 23:15:47.824] [main/INFO] [KubeJS/]: Skipping minecraft:particle_type registry
-[17Nov2026 23:15:47.838] [main/INFO] [KubeJS/]: Skipping minecraft:item registry
-[17Nov2026 23:15:47.849] [main/INFO] [KubeJS/]: Skipping minecraft:entity_type registry
-[17Nov2026 23:15:47.855] [main/INFO] [KubeJS/]: Skipping minecraft:sensor_type registry
-[17Nov2026 23:15:47.855] [main/INFO] [KubeJS/]: Skipping minecraft:memory_module_type registry
-[17Nov2026 23:15:47.855] [main/INFO] [KubeJS/]: Skipping minecraft:potion registry
-[17Nov2026 23:15:47.857] [main/INFO] [KubeJS/]: Skipping minecraft:game_event registry
-[17Nov2026 23:15:47.857] [main/INFO] [KubeJS/]: Skipping minecraft:enchantment registry
-[17Nov2026 23:15:47.861] [main/INFO] [KubeJS/]: Skipping minecraft:block_entity_type registry
-[17Nov2026 23:15:47.862] [main/INFO] [KubeJS/]: Skipping minecraft:painting_variant registry
-[17Nov2026 23:15:47.862] [main/INFO] [KubeJS/]: Skipping minecraft:stat_type registry
-[17Nov2026 23:15:47.862] [main/INFO] [KubeJS/]: Skipping minecraft:custom_stat registry
-[17Nov2026 23:15:47.863] [main/INFO] [KubeJS/]: Skipping minecraft:chunk_status registry
-[17Nov2026 23:15:47.863] [main/INFO] [KubeJS/]: Skipping minecraft:rule_test registry
-[17Nov2026 23:15:47.863] [main/INFO] [KubeJS/]: Skipping minecraft:rule_block_entity_modifier registry
-[17Nov2026 23:15:47.864] [main/INFO] [KubeJS/]: Skipping minecraft:pos_rule_test registry
-[17Nov2026 23:15:47.866] [main/INFO] [KubeJS/]: Skipping minecraft:menu registry
-[17Nov2026 23:15:47.878] [main/INFO] [KubeJS/]: Skipping minecraft:recipe_type registry
-[17Nov2026 23:15:47.881] [main/INFO] [KubeJS/]: Skipping minecraft:recipe_serializer registry
-[17Nov2026 23:15:47.894] [main/INFO] [KubeJS/]: Skipping minecraft:position_source_type registry
-[17Nov2026 23:15:47.894] [main/INFO] [KubeJS/]: Skipping minecraft:command_argument_type registry
-[17Nov2026 23:15:47.897] [main/INFO] [KubeJS/]: Skipping minecraft:villager_type registry
-[17Nov2026 23:15:47.897] [main/INFO] [KubeJS/]: Skipping minecraft:villager_profession registry
-[17Nov2026 23:15:47.897] [main/INFO] [KubeJS/]: Skipping minecraft:point_of_interest_type registry
-[17Nov2026 23:15:47.898] [main/INFO] [KubeJS/]: Skipping minecraft:schedule registry
-[17Nov2026 23:15:47.898] [main/INFO] [KubeJS/]: Skipping minecraft:activity registry
-[17Nov2026 23:15:47.898] [main/INFO] [KubeJS/]: Skipping minecraft:loot_pool_entry_type registry
-[17Nov2026 23:15:47.899] [main/INFO] [KubeJS/]: Skipping minecraft:loot_function_type registry
-[17Nov2026 23:15:47.899] [main/INFO] [KubeJS/]: Skipping minecraft:loot_condition_type registry
-[17Nov2026 23:15:47.903] [main/INFO] [KubeJS/]: Skipping minecraft:loot_number_provider_type registry
-[17Nov2026 23:15:47.904] [main/INFO] [KubeJS/]: Skipping minecraft:loot_nbt_provider_type registry
-[17Nov2026 23:15:47.905] [main/INFO] [KubeJS/]: Skipping minecraft:loot_score_provider_type registry
-[17Nov2026 23:15:47.906] [main/INFO] [KubeJS/]: Skipping minecraft:float_provider_type registry
-[17Nov2026 23:15:47.906] [main/INFO] [KubeJS/]: Skipping minecraft:int_provider_type registry
-[17Nov2026 23:15:47.906] [main/INFO] [KubeJS/]: Skipping minecraft:height_provider_type registry
-[17Nov2026 23:15:47.906] [main/INFO] [KubeJS/]: Skipping minecraft:block_predicate_type registry
-[17Nov2026 23:15:47.907] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/carver registry
-[17Nov2026 23:15:47.907] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/feature registry
-[17Nov2026 23:15:47.908] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_processor registry
-[17Nov2026 23:15:47.908] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_placement registry
-[17Nov2026 23:15:47.908] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_piece registry
-[17Nov2026 23:15:47.908] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_type registry
-[17Nov2026 23:15:47.910] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/placement_modifier_type registry
-[17Nov2026 23:15:47.910] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/block_state_provider_type registry
-[17Nov2026 23:15:47.911] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/foliage_placer_type registry
-[17Nov2026 23:15:47.911] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/trunk_placer_type registry
-[17Nov2026 23:15:47.911] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/root_placer_type registry
-[17Nov2026 23:15:47.912] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/tree_decorator_type registry
-[17Nov2026 23:15:47.912] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/feature_size_type registry
-[17Nov2026 23:15:47.913] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/biome_source registry
-[17Nov2026 23:15:47.913] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/chunk_generator registry
-[17Nov2026 23:15:47.914] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/material_condition registry
-[17Nov2026 23:15:47.914] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/material_rule registry
-[17Nov2026 23:15:47.915] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/density_function_type registry
-[17Nov2026 23:15:47.915] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_pool_element registry
-[17Nov2026 23:15:47.915] [main/INFO] [KubeJS/]: Skipping minecraft:cat_variant registry
-[17Nov2026 23:15:47.916] [main/INFO] [KubeJS/]: Skipping minecraft:frog_variant registry
-[17Nov2026 23:15:47.916] [main/INFO] [KubeJS/]: Skipping minecraft:banner_pattern registry
-[17Nov2026 23:15:47.917] [main/INFO] [KubeJS/]: Skipping minecraft:instrument registry
-[17Nov2026 23:15:47.917] [main/INFO] [KubeJS/]: Skipping minecraft:decorated_pot_patterns registry
-[17Nov2026 23:15:47.919] [main/INFO] [KubeJS/]: Skipping minecraft:creative_mode_tab registry
-[17Nov2026 23:15:47.922] [main/INFO] [KubeJS/]: Skipping forge:biome_modifier_serializers registry
-[17Nov2026 23:15:47.929] [main/INFO] [KubeJS/]: Skipping forge:display_contexts registry
-[17Nov2026 23:15:47.931] [main/INFO] [KubeJS/]: Skipping forge:entity_data_serializers registry
-[17Nov2026 23:15:47.933] [main/INFO] [KubeJS/]: Skipping forge:fluid_type registry
-[17Nov2026 23:15:47.938] [main/INFO] [KubeJS/]: Skipping forge:global_loot_modifier_serializers registry
-[17Nov2026 23:15:47.939] [main/INFO] [KubeJS/]: Skipping forge:holder_set_type registry
-[17Nov2026 23:15:47.946] [main/INFO] [KubeJS/]: Skipping forge:structure_modifier_serializers registry
-[17Nov2026 23:15:47.947] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/biome registry
-[17Nov2026 23:15:47.947] [main/INFO] [KubeJS/]: Skipping palladium:abilities registry
-[17Nov2026 23:15:48.008] [main/INFO] [KubeJS/]: Skipping palladium:accessories registry
-[17Nov2026 23:15:48.012] [main/INFO] [KubeJS/]: Skipping palladium:condition_serializer registry
-[17Nov2026 23:15:48.022] [main/INFO] [KubeJS/]: Skipping palladium:entity_effects registry
-[17Nov2026 23:15:48.023] [main/INFO] [KubeJS/]: Skipping palladium:icon_serializers registry
-[17Nov2026 23:15:48.024] [main/INFO] [KubeJS/]: Skipping palladium:power_providers registry
-[17Nov2026 23:15:48.024] [main/INFO] [KubeJS/]: Skipping palladium:suit_set registry
-[17Nov2026 23:15:48.107] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/jackr/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
-[17Nov2026 23:15:48.107] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/jackr/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
-[17Nov2026 23:15:48.107] [main/ERROR] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: File /addon/.mcassetsroot does not exist in classpath
-[17Nov2026 23:15:48.282] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: abilities.html
-[17Nov2026 23:15:48.293] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: conditions.html
-[17Nov2026 23:15:48.295] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: creative_mode_tabs.html
-[17Nov2026 23:15:48.302] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: armor_materials.html
-[17Nov2026 23:15:48.304] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: tool_tiers.html
-[17Nov2026 23:15:48.307] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: blocks.html
-[17Nov2026 23:15:48.312] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: items.html
-[17Nov2026 23:15:48.315] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: icons.html
-[17Nov2026 23:15:48.320] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: variables.html
-[17Nov2026 23:15:48.324] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: accessories.html
-[17Nov2026 23:15:48.325] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: accessory_slots.html
-[17Nov2026 23:15:48.336] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: trails.html
-[17Nov2026 23:15:48.337] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: energy_beam_renderers.html
-[17Nov2026 23:15:48.372] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
-[17Nov2026 23:15:48.374] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 1 ms
-[17Nov2026 23:15:48.374] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
-[17Nov2026 23:15:48.387] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 13 ms
-[17Nov2026 23:15:48.387] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: lotn
-[17Nov2026 23:15:48.388] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: lotn finished after 0 ms
-[17Nov2026 23:15:48.388] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: lotn
-[17Nov2026 23:15:48.400] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: lotn finished after 11 ms
-[17Nov2026 23:15:48.400] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id lotn
-[17Nov2026 23:15:48.404] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id lotn finished after 4 ms
-[17Nov2026 23:15:48.404] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id lotn
-[17Nov2026 23:15:48.405] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id lotn finished after 0 ms
-[17Nov2026 23:15:48.405] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 33 ms
-[17Nov2026 23:15:48.411] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 11, old count: 7, new count: 12, removed stale: 0, written: 4
+[25Nov2026 23:23:20.220] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\jackr\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.23, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, lotn, --all, --output, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\generated\resources, --existing, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\main\resources, --mixin.config, lotn.mixins.json]
+[25Nov2026 23:23:20.226] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.19 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[25Nov2026 23:23:20.349] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[25Nov2026 23:23:20.387] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/jackr/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23129!/ Service=ModLauncher Env=CLIENT
+[25Nov2026 23:23:20.620] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.23\103ee0ecf6e5e4a971ee1ae68384e96fd73b097f\javafmllanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[25Nov2026 23:23:20.625] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.23\2531b2da1460bc09c8ec3bf946e641de664b460d\lowcodelanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[25Nov2026 23:23:20.630] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.23\eebf4eae01f6fde63717bb38b77f9b6b1b50f8\mclanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[25Nov2026 23:23:20.633] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\jackr\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.23\ef56cfb608a4356c3f99dd6a4fa81ce33029bcde\fmlcore-1.20.1-47.4.23.jar is missing mods.toml file
+[25Nov2026 23:23:20.853] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: playeranimator. Using Mod File: C:\Users\jackr\.gradle\caches\forge_gradle\deobf_dependencies\dev\kosmx\player-anim\player-animation-lib-forge\1.0.2-rc1+1.20_mapped_parchment_2023.06.26-1.20.1\player-animation-lib-forge-1.0.2-rc1+1.20_mapped_parchment_2023.06.26-1.20.1.jar
+[25Nov2026 23:23:20.853] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: palladiumcore. Using Mod File: C:\Users\jackr\.gradle\caches\forge_gradle\deobf_dependencies\net\threetag\palladiumcore-forge\1.0.1+1.20.1_mapped_parchment_2023.06.26-1.20.1\palladiumcore-forge-1.0.1+1.20.1_mapped_parchment_2023.06.26-1.20.1.jar
+[25Nov2026 23:23:20.853] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[25Nov2026 23:23:22.154] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[25Nov2026 23:23:22.164] [main/ERROR] [mixin/]: Mixin config palladiumcore-common.mixins.json does not specify "minVersion" property
+[25Nov2026 23:23:22.165] [main/ERROR] [mixin/]: Mixin config palladiumcore.mixins.json does not specify "minVersion" property
+[25Nov2026 23:23:22.177] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\jackr\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, lotn, --all, --output, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\generated\resources, --existing, C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\src\main\resources]
+[25Nov2026 23:23:22.247] [main/WARN] [mixin/]: Reference map 'lotn.refmap.json' for lotn.mixins.json could not be read. If this is a development environment you can ignore this message
+[25Nov2026 23:23:22.555] [main/INFO] [mixin/]: Remapping refMap rhino-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.558] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.561] [main/INFO] [mixin/]: Remapping refMap architectury-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.562] [main/INFO] [mixin/]: Remapping refMap architectury-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.564] [main/INFO] [mixin/]: Remapping refMap player-animation-lib-minecraft_common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.564] [main/INFO] [mixin/]: Remapping refMap palladiumcore-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.565] [main/INFO] [mixin/]: Remapping refMap palladiumcore-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.566] [main/INFO] [mixin/]: Remapping refMap kubejs-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.566] [main/INFO] [mixin/]: Remapping refMap kubejs-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.568] [main/INFO] [mixin/]: Remapping refMap curios.refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.578] [main/INFO] [mixin/]: Remapping refMap palladium-common-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.579] [main/INFO] [mixin/]: Remapping refMap palladium-forge-refmap.json using C:\Users\jackr\OneDrive\Documents\Jacks folder\Ninjago mod\Legacy of the Ninja\build\createSrgToMcp\output.srg
+[25Nov2026 23:23:22.962] [main/WARN] [mixin/]: Error loading class: mezz/modnametooltip/TooltipEventHandler (java.lang.ClassNotFoundException: mezz.modnametooltip.TooltipEventHandler)
+[25Nov2026 23:23:22.963] [main/WARN] [mixin/]: Error loading class: me/shedaniel/rei/impl/client/ClientHelperImpl (java.lang.ClassNotFoundException: me.shedaniel.rei.impl.client.ClientHelperImpl)
+[25Nov2026 23:23:23.200] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.2.0).
+[25Nov2026 23:23:23.387] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [lotn]
+[25Nov2026 23:23:25.102] [main/WARN] [mixin/]: @Inject(@At("INVOKE_ASSIGN")) Shift.BY=1 on palladiumcore-common.mixins.json:LightningBoltMixin::handler$zbd000$tick exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[25Nov2026 23:23:27.189] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
+[25Nov2026 23:23:27.190] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.23 Initialized
+[25Nov2026 23:23:27.385] [modloading-worker-0/INFO] [KubeJS/]: Loaded common.properties
+[25Nov2026 23:23:27.386] [modloading-worker-0/INFO] [KubeJS/]: Loaded dev.properties
+[25Nov2026 23:23:27.394] [modloading-worker-0/INFO] [KubeJS Startup/]: Capturing errors for startup scripts enabled
+[25Nov2026 23:23:27.394] [modloading-worker-0/INFO] [KubeJS/]: Looking for KubeJS plugins...
+[25Nov2026 23:23:27.405] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source kubejs
+[25Nov2026 23:23:27.406] [modloading-worker-0/WARN] [software.bernie.geckolib.GeckoLib/]: Minecraft.getInstance() was null, could not register reload listeners
+[25Nov2026 23:23:27.414] [modloading-worker-0/WARN] [KubeJS/]: Plugin dev.latvian.mods.kubejs.integration.forge.gamestages.GameStagesIntegration does not have required mod gamestages loaded, skipping
+[25Nov2026 23:23:27.415] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source palladium
+[25Nov2026 23:23:27.462] [modloading-worker-0/INFO] [KubeJS/]: Done in 67.29 ms
+[25Nov2026 23:23:27.527] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
+[25Nov2026 23:23:27.528] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[25Nov2026 23:23:27.555] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[25Nov2026 23:23:27.559] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 3.209 ms
+[25Nov2026 23:23:27.772] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Loading Rhino Minecraft remapper...
+[25Nov2026 23:23:27.773] [modloading-worker-0/INFO] [dev.latvian.mods.rhino.mod.util.RhinoProperties/]: Rhino properties loaded.
+[25Nov2026 23:23:27.774] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Loading mappings for 1.20.1
+[25Nov2026 23:23:27.825] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Done in 0.053 s
+[25Nov2026 23:23:28.063] [modloading-worker-0/INFO] [KubeJS Startup/]: example.js#5: Hello, World! (Loaded startup scripts)
+[25Nov2026 23:23:28.065] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded script startup_scripts:example.js in 0.029 s
+[25Nov2026 23:23:28.067] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded 1/1 KubeJS startup scripts in 0.24 s with 0 errors and 0 warnings
+[25Nov2026 23:23:28.097] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id kubejs:send_data_from_client
+[25Nov2026 23:23:28.098] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:send_data_from_server
+[25Nov2026 23:23:28.099] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:paint
+[25Nov2026 23:23:28.099] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:add_stage
+[25Nov2026 23:23:28.099] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:remove_stage
+[25Nov2026 23:23:28.099] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:sync_stages
+[25Nov2026 23:23:28.101] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id kubejs:first_click
+[25Nov2026 23:23:28.101] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:toast
+[25Nov2026 23:23:28.103] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:reload_startup_scripts
+[25Nov2026 23:23:28.103] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:display_server_errors
+[25Nov2026 23:23:28.104] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:display_client_errors
+[25Nov2026 23:23:28.112] [main/INFO] [net.threetag.palladium.Palladium/]: Starting addonpack initialisation...
+[25Nov2026 23:23:28.120] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:architectury as it's not been marked as an addonpack
+[25Nov2026 23:23:28.121] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.124] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:curios as it's not been marked as an addonpack
+[25Nov2026 23:23:28.124] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.124] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:forge as it's not been marked as an addonpack
+[25Nov2026 23:23:28.125] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.125] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:geckolib as it's not been marked as an addonpack
+[25Nov2026 23:23:28.125] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.125] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:jei as it's not been marked as an addonpack
+[25Nov2026 23:23:28.125] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.126] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:kubejs as it's not been marked as an addonpack
+[25Nov2026 23:23:28.126] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.127] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:lotn as it's not been marked as an addonpack
+[25Nov2026 23:23:28.127] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.127] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:minecraft as it's not been marked as an addonpack
+[25Nov2026 23:23:28.127] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.128] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:mixinextras as it's not been marked as an addonpack
+[25Nov2026 23:23:28.128] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.128] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:palladium as it's not been marked as an addonpack
+[25Nov2026 23:23:28.128] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.128] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:palladiumcore as it's not been marked as an addonpack
+[25Nov2026 23:23:28.128] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.128] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:playeranimator as it's not been marked as an addonpack
+[25Nov2026 23:23:28.128] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.128] [main/INFO] [net.threetag.palladium.Palladium/]: Skipping mod:rhino as it's not been marked as an addonpack
+[25Nov2026 23:23:28.129] [main/ERROR] [net.threetag.palladium.Palladium/]: Cannot invoke "net.threetag.palladium.addonpack.PackData.getId()" because "packData" is null
+[25Nov2026 23:23:28.130] [main/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: architectury-forge-9.2.14_mapped_parchment_2023.06.26-1.20.1.jar, curios-IPQlZkz1_mapped_parchment_2023.06.26-1.20.1.jar, , geckolib-forge-1.20.1-4.8.4_mapped_parchment_2023.06.26-1.20.1.jar, jei-1.20.1-forge-15.20.0.100_mapped_parchment_2023.06.26-1.20.1.jar, kubejs-forge-v2001.6.5-build.26_mapped_parchment_2023.06.26-1.20.1.jar, main, forge-1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1-recomp.jar, mixinextras-forge-0.2.0.jar, palladium-forge-4.5.9+1.20.1_mapped_parchment_2023.06.26-1.20.1.jar, palladiumcore-forge-1.0.1+1.20.1_mapped_parchment_2023.06.26-1.20.1.jar, player-animation-lib-forge-1.0.2-rc1+1.20_mapped_parchment_2023.06.26-1.20.1.jar, rhino-forge-v2101.2.8-build.91_mapped_parchment_2023.06.26-1.20.1.jar
+[25Nov2026 23:23:28.147] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack creative_mode_tab
+[25Nov2026 23:23:28.147] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack armor materials
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack tool tiers
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack block
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack item
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack suit_set
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack particle_type
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack point_of_interest_type
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack villager_profession
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack accessory slots
+[25Nov2026 23:23:28.148] [main/INFO] [net.threetag.palladium.Palladium/]: Registered 0 addonpack accessories
+[25Nov2026 23:23:28.149] [main/INFO] [net.threetag.palladium.Palladium/]: Finished addonpack initialisation!
+[25Nov2026 23:23:28.199] [main/INFO] [KubeJS/]: Skipping minecraft:sound_event registry
+[25Nov2026 23:23:28.208] [main/INFO] [KubeJS/]: Skipping minecraft:fluid registry
+[25Nov2026 23:23:28.212] [main/INFO] [KubeJS/]: Skipping minecraft:block registry
+[25Nov2026 23:23:28.219] [main/INFO] [KubeJS/]: Skipping minecraft:attribute registry
+[25Nov2026 23:23:28.220] [main/INFO] [KubeJS/]: Skipping minecraft:mob_effect registry
+[25Nov2026 23:23:28.220] [main/INFO] [KubeJS/]: Skipping minecraft:particle_type registry
+[25Nov2026 23:23:28.235] [main/INFO] [KubeJS/]: Skipping minecraft:item registry
+[25Nov2026 23:23:28.245] [main/INFO] [KubeJS/]: Skipping minecraft:entity_type registry
+[25Nov2026 23:23:28.251] [main/INFO] [KubeJS/]: Skipping minecraft:sensor_type registry
+[25Nov2026 23:23:28.251] [main/INFO] [KubeJS/]: Skipping minecraft:memory_module_type registry
+[25Nov2026 23:23:28.251] [main/INFO] [KubeJS/]: Skipping minecraft:potion registry
+[25Nov2026 23:23:28.252] [main/INFO] [KubeJS/]: Skipping minecraft:game_event registry
+[25Nov2026 23:23:28.252] [main/INFO] [KubeJS/]: Skipping minecraft:enchantment registry
+[25Nov2026 23:23:28.255] [main/INFO] [KubeJS/]: Skipping minecraft:block_entity_type registry
+[25Nov2026 23:23:28.255] [main/INFO] [KubeJS/]: Skipping minecraft:painting_variant registry
+[25Nov2026 23:23:28.256] [main/INFO] [KubeJS/]: Skipping minecraft:stat_type registry
+[25Nov2026 23:23:28.256] [main/INFO] [KubeJS/]: Skipping minecraft:custom_stat registry
+[25Nov2026 23:23:28.256] [main/INFO] [KubeJS/]: Skipping minecraft:chunk_status registry
+[25Nov2026 23:23:28.258] [main/INFO] [KubeJS/]: Skipping minecraft:rule_test registry
+[25Nov2026 23:23:28.258] [main/INFO] [KubeJS/]: Skipping minecraft:rule_block_entity_modifier registry
+[25Nov2026 23:23:28.259] [main/INFO] [KubeJS/]: Skipping minecraft:pos_rule_test registry
+[25Nov2026 23:23:28.260] [main/INFO] [KubeJS/]: Skipping minecraft:menu registry
+[25Nov2026 23:23:28.274] [main/INFO] [KubeJS/]: Skipping minecraft:recipe_type registry
+[25Nov2026 23:23:28.275] [main/INFO] [KubeJS/]: Skipping minecraft:recipe_serializer registry
+[25Nov2026 23:23:28.286] [main/INFO] [KubeJS/]: Skipping minecraft:position_source_type registry
+[25Nov2026 23:23:28.287] [main/INFO] [KubeJS/]: Skipping minecraft:command_argument_type registry
+[25Nov2026 23:23:28.289] [main/INFO] [KubeJS/]: Skipping minecraft:villager_type registry
+[25Nov2026 23:23:28.289] [main/INFO] [KubeJS/]: Skipping minecraft:villager_profession registry
+[25Nov2026 23:23:28.289] [main/INFO] [KubeJS/]: Skipping minecraft:point_of_interest_type registry
+[25Nov2026 23:23:28.290] [main/INFO] [KubeJS/]: Skipping minecraft:schedule registry
+[25Nov2026 23:23:28.290] [main/INFO] [KubeJS/]: Skipping minecraft:activity registry
+[25Nov2026 23:23:28.290] [main/INFO] [KubeJS/]: Skipping minecraft:loot_pool_entry_type registry
+[25Nov2026 23:23:28.290] [main/INFO] [KubeJS/]: Skipping minecraft:loot_function_type registry
+[25Nov2026 23:23:28.292] [main/INFO] [KubeJS/]: Skipping minecraft:loot_condition_type registry
+[25Nov2026 23:23:28.293] [main/INFO] [KubeJS/]: Skipping minecraft:loot_number_provider_type registry
+[25Nov2026 23:23:28.294] [main/INFO] [KubeJS/]: Skipping minecraft:loot_nbt_provider_type registry
+[25Nov2026 23:23:28.294] [main/INFO] [KubeJS/]: Skipping minecraft:loot_score_provider_type registry
+[25Nov2026 23:23:28.294] [main/INFO] [KubeJS/]: Skipping minecraft:float_provider_type registry
+[25Nov2026 23:23:28.294] [main/INFO] [KubeJS/]: Skipping minecraft:int_provider_type registry
+[25Nov2026 23:23:28.295] [main/INFO] [KubeJS/]: Skipping minecraft:height_provider_type registry
+[25Nov2026 23:23:28.295] [main/INFO] [KubeJS/]: Skipping minecraft:block_predicate_type registry
+[25Nov2026 23:23:28.295] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/carver registry
+[25Nov2026 23:23:28.295] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/feature registry
+[25Nov2026 23:23:28.295] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_processor registry
+[25Nov2026 23:23:28.297] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_placement registry
+[25Nov2026 23:23:28.297] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_piece registry
+[25Nov2026 23:23:28.297] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_type registry
+[25Nov2026 23:23:28.297] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/placement_modifier_type registry
+[25Nov2026 23:23:28.297] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/block_state_provider_type registry
+[25Nov2026 23:23:28.298] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/foliage_placer_type registry
+[25Nov2026 23:23:28.298] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/trunk_placer_type registry
+[25Nov2026 23:23:28.298] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/root_placer_type registry
+[25Nov2026 23:23:28.299] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/tree_decorator_type registry
+[25Nov2026 23:23:28.299] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/feature_size_type registry
+[25Nov2026 23:23:28.299] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/biome_source registry
+[25Nov2026 23:23:28.299] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/chunk_generator registry
+[25Nov2026 23:23:28.300] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/material_condition registry
+[25Nov2026 23:23:28.300] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/material_rule registry
+[25Nov2026 23:23:28.300] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/density_function_type registry
+[25Nov2026 23:23:28.301] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_pool_element registry
+[25Nov2026 23:23:28.301] [main/INFO] [KubeJS/]: Skipping minecraft:cat_variant registry
+[25Nov2026 23:23:28.301] [main/INFO] [KubeJS/]: Skipping minecraft:frog_variant registry
+[25Nov2026 23:23:28.302] [main/INFO] [KubeJS/]: Skipping minecraft:banner_pattern registry
+[25Nov2026 23:23:28.302] [main/INFO] [KubeJS/]: Skipping minecraft:instrument registry
+[25Nov2026 23:23:28.302] [main/INFO] [KubeJS/]: Skipping minecraft:decorated_pot_patterns registry
+[25Nov2026 23:23:28.304] [main/INFO] [KubeJS/]: Skipping minecraft:creative_mode_tab registry
+[25Nov2026 23:23:28.308] [main/INFO] [KubeJS/]: Skipping forge:biome_modifier_serializers registry
+[25Nov2026 23:23:28.315] [main/INFO] [KubeJS/]: Skipping forge:display_contexts registry
+[25Nov2026 23:23:28.315] [main/INFO] [KubeJS/]: Skipping forge:entity_data_serializers registry
+[25Nov2026 23:23:28.316] [main/INFO] [KubeJS/]: Skipping forge:fluid_type registry
+[25Nov2026 23:23:28.320] [main/INFO] [KubeJS/]: Skipping forge:global_loot_modifier_serializers registry
+[25Nov2026 23:23:28.321] [main/INFO] [KubeJS/]: Skipping forge:holder_set_type registry
+[25Nov2026 23:23:28.325] [main/INFO] [KubeJS/]: Skipping forge:structure_modifier_serializers registry
+[25Nov2026 23:23:28.326] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/biome registry
+[25Nov2026 23:23:28.326] [main/INFO] [KubeJS/]: Skipping palladium:abilities registry
+[25Nov2026 23:23:28.368] [main/INFO] [KubeJS/]: Skipping palladium:accessories registry
+[25Nov2026 23:23:28.370] [main/INFO] [KubeJS/]: Skipping palladium:condition_serializer registry
+[25Nov2026 23:23:28.379] [main/INFO] [KubeJS/]: Skipping palladium:entity_effects registry
+[25Nov2026 23:23:28.380] [main/INFO] [KubeJS/]: Skipping palladium:icon_serializers registry
+[25Nov2026 23:23:28.381] [main/INFO] [KubeJS/]: Skipping palladium:power_providers registry
+[25Nov2026 23:23:28.381] [main/INFO] [KubeJS/]: Skipping palladium:suit_set registry
+[25Nov2026 23:23:28.465] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/jackr/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[25Nov2026 23:23:28.465] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/jackr/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.23_mapped_parchment_2023.06.26-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[25Nov2026 23:23:28.465] [main/ERROR] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: File /addon/.mcassetsroot does not exist in classpath
+[25Nov2026 23:23:28.618] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: abilities.html
+[25Nov2026 23:23:28.628] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: conditions.html
+[25Nov2026 23:23:28.630] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: creative_mode_tabs.html
+[25Nov2026 23:23:28.646] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: armor_materials.html
+[25Nov2026 23:23:28.647] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: tool_tiers.html
+[25Nov2026 23:23:28.650] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: blocks.html
+[25Nov2026 23:23:28.656] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: items.html
+[25Nov2026 23:23:28.658] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: icons.html
+[25Nov2026 23:23:28.663] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: variables.html
+[25Nov2026 23:23:28.667] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: accessories.html
+[25Nov2026 23:23:28.668] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: accessory_slots.html
+[25Nov2026 23:23:28.677] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: trails.html
+[25Nov2026 23:23:28.680] [main/INFO] [net.threetag.palladium.Palladium/]: Successfully generated documentation file: energy_beam_renderers.html
+[25Nov2026 23:23:28.712] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[25Nov2026 23:23:28.715] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 1 ms
+[25Nov2026 23:23:28.715] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[25Nov2026 23:23:28.729] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 15 ms
+[25Nov2026 23:23:28.730] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: lotn
+[25Nov2026 23:23:28.730] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: lotn finished after 0 ms
+[25Nov2026 23:23:28.730] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: lotn
+[25Nov2026 23:23:28.740] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: lotn finished after 9 ms
+[25Nov2026 23:23:28.740] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id lotn
+[25Nov2026 23:23:28.742] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id lotn finished after 1 ms
+[25Nov2026 23:23:28.742] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id lotn
+[25Nov2026 23:23:28.743] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id lotn finished after 0 ms
+[25Nov2026 23:23:28.743] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 30 ms
+[25Nov2026 23:23:28.748] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 13, old count: 11, new count: 14, removed stale: 0, written: 2

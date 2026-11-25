@@ -29,8 +29,12 @@ public class moditems {
 
     public static final RegistryObject<Item> GI_HOOD = ITEMS.register("gi_hood",
             () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.HELMET, new Item.Properties()));
+    public static final RegistryObject<Item> GI_HALF_MASK = ITEMS.register("gi_half_mask",
+            () -> new GiAmorItemalt(ModArmorMaterials.GI, ArmorItem.Type.HELMET, new Item.Properties()));
     public static final RegistryObject<Item> GI_TORSO = ITEMS.register("gi_torso",
             () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+    public static final RegistryObject<Item> GI_TORSO_SLEEVLESS = ITEMS.register("gi_torso_sleevless",
+            () -> new GiAmorItemalt(ModArmorMaterials.GI, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
     public static final RegistryObject<Item> GI_PANTS = ITEMS.register("gi_pants",
             () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.LEGGINGS, new Item.Properties()));
     public static final RegistryObject<Item> GI_BOOTS = ITEMS.register("gi_boots",
