@@ -39,6 +39,9 @@ public class moditems {
             () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.LEGGINGS, new Item.Properties()));
     public static final RegistryObject<Item> GI_BOOTS = ITEMS.register("gi_boots",
             () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.BOOTS, new Item.Properties()));
+    public static final RegistryObject<Item> HEADBAND_ICON = ITEMS.register("headband_icon",
+            () -> new Giheadband(ModArmorMaterials.GI, ArmorItem.Type.HELMET, new Item.Properties()));
+
 
     public static final RegistryObject<Item> IRON_KATANA = ITEMS.register("iron_katana",
             () -> new SwordItem(Tiers.IRON,2,-2f, new Item.Properties()));

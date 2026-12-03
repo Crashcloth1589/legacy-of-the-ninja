@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-25T23:23:28.7432199	Item Models: lotn
+// 1.20.1	2026-12-02T20:13:15.1003008	Item Models: lotn
 900697e693c06719a64145fc01c2693ddc57e57d assets/lotn/models/item/empty_ink_well.json
 453455f17bf4201fc7bf3e82e08d383b613cd16a assets/lotn/models/item/gi_boots.json
 78a1d9cb3c57a5359ce9cae272f70b09a6a01218 assets/lotn/models/item/gi_half_mask.json
@@ -6,6 +6,7 @@
 ae6656c8c03b3ff4e5cc3fe5c47a90f6f53606be assets/lotn/models/item/gi_pants.json
 586c7a1d0d5a2ac1c7d5204ff3e761dbbf2d893d assets/lotn/models/item/gi_torso.json
 54622d2b3f79ed408890d48f9dd3a1bdebb654ce assets/lotn/models/item/gi_torso_sleevless.json
+079a9a89ab63b975741350094c52dd263be7d790 assets/lotn/models/item/headband_icon.json
 37ea3cb27828e9c3ab232c1794d44382956592cd assets/lotn/models/item/ink_well_0.json
 65a0fb2695f547024217ad2b6bc0581c686e36fb assets/lotn/models/item/ink_well_1.json
 47dcc130c143500f61119f10328b4cc49804e771 assets/lotn/models/item/ink_well_2.json

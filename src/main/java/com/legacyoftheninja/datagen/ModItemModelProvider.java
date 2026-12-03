@@ -30,6 +30,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(moditems.SPINJITZU_SCROLL);
         simpleItem(moditems.GI_HALF_MASK);
         simpleItem(moditems.GI_TORSO_SLEEVLESS);
+        simpleItem(moditems.HEADBAND_ICON);
     }
 
     private ItemModelBuilder simpleItem(RegistryObject<Item> item) {

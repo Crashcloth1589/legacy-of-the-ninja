@@ -1,5 +1,6 @@
 package com.legacyoftheninja;
 
+import com.legacyoftheninja.item.client.GiheadbandCuriosRenderer;
 import com.mojang.logging.LogUtils;
 import com.legacyoftheninja.block.ModBlocks;
 import com.legacyoftheninja.entity.ModEntities;
@@ -25,6 +26,7 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.threetag.palladiumcore.forge.PalladiumCoreForge;
 import org.slf4j.Logger;
+import top.theillusivec4.curios.api.client.CuriosRendererRegistry;
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(lotn.MOD_ID)
@@ -54,6 +56,8 @@ public class lotn {
 
 
         LotnAbilities.init();
+
+
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
@@ -99,6 +103,9 @@ public class lotn {
 
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
+
+
+            CuriosRendererRegistry.register(moditems.HEADBAND_ICON.get(), () -> new GiheadbandCuriosRenderer());
 
             EntityRenderers.register(ModEntities.IRON_SHURIKEN_PROJECTILE_ENTITY.get(), ThrownItemRenderer::new);
 
