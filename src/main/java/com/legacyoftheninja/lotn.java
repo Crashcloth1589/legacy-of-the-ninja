@@ -1,6 +1,6 @@
 package com.legacyoftheninja;
 
-import com.legacyoftheninja.item.client.GiheadbandCuriosRenderer;
+import com.legacyoftheninja.item.client.*;
 import com.mojang.logging.LogUtils;
 import com.legacyoftheninja.block.ModBlocks;
 import com.legacyoftheninja.entity.ModEntities;
@@ -106,6 +106,11 @@ public class lotn {
 
 
             CuriosRendererRegistry.register(moditems.HEADBAND_ICON.get(), () -> new GiheadbandCuriosRenderer());
+            CuriosRendererRegistry.register(moditems.ROPE_ICON.get(), () -> new GiropeCuriosRenderer());
+            CuriosRendererRegistry.register(moditems.GI_HALF_MASK_AND_BANDANA.get(), () -> new GiheadbandmaskCuriosRenderer());
+            CuriosRendererRegistry.register(moditems.GLOVES_ICON.get(), () -> new GiglovesCuriosRenderer());
+            CuriosRendererRegistry.register(moditems.GI_UNDERSHIRT_ICON.get(), () -> new GiundershirtCuriosRenderer());
+            CuriosRendererRegistry.register(moditems.BELT_ICON.get(), () -> new GibeltCuriosRenderer());
 
             EntityRenderers.register(ModEntities.IRON_SHURIKEN_PROJECTILE_ENTITY.get(), ThrownItemRenderer::new);
 

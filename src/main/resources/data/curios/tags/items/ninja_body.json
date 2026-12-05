@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "lotn:rope_icon",
+    "lotn:gloves_icon",
+    "lotn:gi_undershirt_icon",
+    "lotn:belt_icon"
+  ]
+}

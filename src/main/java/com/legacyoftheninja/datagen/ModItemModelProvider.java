@@ -31,6 +31,11 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(moditems.GI_HALF_MASK);
         simpleItem(moditems.GI_TORSO_SLEEVLESS);
         simpleItem(moditems.HEADBAND_ICON);
+        simpleItem(moditems.ROPE_ICON);
+        simpleItem(moditems.GI_HALF_MASK_AND_BANDANA);
+        simpleItem(moditems.GI_UNDERSHIRT_ICON);
+        simpleItem(moditems.GLOVES_ICON);
+        simpleItem(moditems.BELT_ICON);
     }
 
     private ItemModelBuilder simpleItem(RegistryObject<Item> item) {

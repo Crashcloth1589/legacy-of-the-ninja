@@ -41,7 +41,16 @@ public class moditems {
             () -> new GiAmorItem(ModArmorMaterials.GI, ArmorItem.Type.BOOTS, new Item.Properties()));
     public static final RegistryObject<Item> HEADBAND_ICON = ITEMS.register("headband_icon",
             () -> new Giheadband(ModArmorMaterials.GI, ArmorItem.Type.HELMET, new Item.Properties()));
-
+    public static final RegistryObject<Item> ROPE_ICON = ITEMS.register("rope_icon",
+            () -> new Girope(ModArmorMaterials.GI, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+    public static final RegistryObject<Item> GI_HALF_MASK_AND_BANDANA = ITEMS.register("gi_half_mask_and_bandana",
+            () -> new Giheadbandmask(ModArmorMaterials.GI, ArmorItem.Type.HELMET, new Item.Properties()));
+    public static final RegistryObject<Item> GLOVES_ICON = ITEMS.register("gloves_icon",
+            () -> new Gigloves(ModArmorMaterials.GI, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+    public static final RegistryObject<Item> GI_UNDERSHIRT_ICON = ITEMS.register("gi_undershirt_icon",
+            () -> new Giundershirt(ModArmorMaterials.GI, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+    public static final RegistryObject<Item> BELT_ICON = ITEMS.register("belt_icon",
+            () -> new Gibelt(ModArmorMaterials.GI, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
 
     public static final RegistryObject<Item> IRON_KATANA = ITEMS.register("iron_katana",
             () -> new SwordItem(Tiers.IRON,2,-2f, new Item.Properties()));

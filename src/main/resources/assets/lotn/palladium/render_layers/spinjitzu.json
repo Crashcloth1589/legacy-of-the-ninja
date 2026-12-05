@@ -27,12 +27,17 @@
         "variables": {},
         "transformers": []
       },
-      "animation_file": "lotn:animations/spinjitzu.animation.json",
-      "animation_controller": [
+      "animation_file": "lotn:animations/spinjitzu_prime.animation.json",
+      "animation_controller":[
+        {
+          "name": "looping",
+          "transition_tick_time": 0,
+          "animation": "animation.spinjitzu_spin"
+        },
         {
           "name": "looping_controller",
           "transition_tick_time": 0,
-          "animation": "animation.spinjitzu_spin"
+          "animation": "animation.spinjitzu.rise"
         }
       ],
       "bones": {
@@ -77,12 +82,17 @@
         "variables": {},
         "transformers": []
       },
-      "animation_file": "lotn:animations/spinjitzu.animation.json",
-      "animation_controller": [
+      "animation_file": "lotn:animations/spinjitzu_prime.animation.json",
+      "animation_controller":[
+        {
+          "name": "looping",
+          "transition_tick_time": 0,
+          "animation": "animation.spinjitzu_spin"
+        },
         {
           "name": "looping_controller",
           "transition_tick_time": 0,
-          "animation": "animation.spinjitzu_spin"
+          "animation": "animation.spinjitzu.rise"
         }
       ],
       "bones": {
@@ -127,12 +137,17 @@
         "variables": {},
         "transformers": []
       },
-      "animation_file": "lotn:animations/spinjitzu.animation.json",
-      "animation_controller": [
+      "animation_file": "lotn:animations/spinjitzu_prime.animation.json",
+      "animation_controller":[
+        {
+          "name": "looping",
+          "transition_tick_time": 0,
+          "animation": "animation.spinjitzu_spin"
+        },
         {
           "name": "looping_controller",
           "transition_tick_time": 0,
-          "animation": "animation.spinjitzu_spin"
+          "animation": "animation.spinjitzu.rise"
         }
       ],
       "bones": {

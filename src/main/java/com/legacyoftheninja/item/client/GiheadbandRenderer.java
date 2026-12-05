@@ -40,7 +40,5 @@ public class GiheadbandRenderer extends DyeableGeoArmorRenderer<Giheadband> {
 
     }
 
-    public void prepForRender(LivingEntity entity, PoseStack poseStack, EquipmentSlot equipmentSlot, HumanoidModel<?> humanoidModel) {
-    }
 }
 

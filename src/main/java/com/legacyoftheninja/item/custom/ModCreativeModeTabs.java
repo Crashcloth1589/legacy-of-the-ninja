@@ -34,6 +34,12 @@ public class ModCreativeModeTabs {
                         pOutput.accept(moditems.GI_TORSO_SLEEVLESS.get());
                         pOutput.accept(moditems.GI_PANTS.get());
                         pOutput.accept(moditems.GI_BOOTS.get());
+                        pOutput.accept(moditems.HEADBAND_ICON.get());
+                        pOutput.accept(moditems.GI_HALF_MASK_AND_BANDANA.get());
+                        pOutput.accept(moditems.GI_UNDERSHIRT_ICON.get());
+                        pOutput.accept(moditems.ROPE_ICON.get());
+                        pOutput.accept(moditems.GLOVES_ICON.get());
+                        pOutput.accept(moditems.BELT_ICON.get());
                     })
                     .build());
 

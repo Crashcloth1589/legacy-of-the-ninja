@@ -34,19 +34,20 @@ public class GiheadbandCuriosRenderer implements ICurioRenderer {
         LivingEntity entity = slotContext.entity();
 
         if (renderLayerParent.getModel() instanceof HumanoidModel<?> humanoidModel) {
-            this.geoRenderer.prepForRender(entity, poseStack, EquipmentSlot.HEAD, humanoidModel);
+            this.geoRenderer.prepForRender(entity, itemStack, EquipmentSlot.HEAD, humanoidModel);
+
+            this.geoRenderer.renderToBuffer(
+                    poseStack,
+                    null,
+                    light,
+                    OverlayTexture.NO_OVERLAY,
+                    1.0F, 1.0F, 1.0F, 1.0F
+            );
+
         }
-
-        this.geoRenderer.renderToBuffer(
-                poseStack,
-                null,
-                light,
-                OverlayTexture.NO_OVERLAY,
-                1.0F, 1.0F, 1.0F, 1.0F
-        );
-
     }
-
 }
+
+
 
 

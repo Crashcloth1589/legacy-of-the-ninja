@@ -1,8 +1,8 @@
-[20:13:13] [INIT] KubeJS 2001.6.4-build.114; MC 2001 forge
-[20:13:13] [INIT] Loaded plugins:
-[20:13:13] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
-[20:13:13] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
-[20:13:13] [INIT] - net.threetag.palladium.compat.kubejs.PalladiumKubeJSPlugin
-[20:13:14] [INFO] example.js#5: Hello, World! (Loaded startup scripts)
-[20:13:14] [INFO] Loaded script startup_scripts:example.js in 0.029 s
-[20:13:14] [INFO] Loaded 1/1 KubeJS startup scripts in 0.267 s with 0 errors and 0 warnings
+[02:17:21] [INIT] KubeJS 2001.6.4-build.114; MC 2001 forge
+[02:17:21] [INIT] Loaded plugins:
+[02:17:21] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[02:17:21] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[02:17:21] [INIT] - net.threetag.palladium.compat.kubejs.PalladiumKubeJSPlugin
+[02:17:21] [INFO] example.js#5: Hello, World! (Loaded startup scripts)
+[02:17:21] [INFO] Loaded script startup_scripts:example.js in 0.03 s
+[02:17:21] [INFO] Loaded 1/1 KubeJS startup scripts in 0.244 s with 0 errors and 0 warnings

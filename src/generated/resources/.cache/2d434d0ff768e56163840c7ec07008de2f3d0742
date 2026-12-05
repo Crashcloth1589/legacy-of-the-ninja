@@ -1,15 +1,20 @@
-// 1.20.1	2026-12-02T20:13:15.1003008	Item Models: lotn
+// 1.20.1	2026-12-05T02:17:22.1656839	Item Models: lotn
+67e9e0727e34c51fac63a117d1c01ba8d840e400 assets/lotn/models/item/belt_icon.json
 900697e693c06719a64145fc01c2693ddc57e57d assets/lotn/models/item/empty_ink_well.json
 453455f17bf4201fc7bf3e82e08d383b613cd16a assets/lotn/models/item/gi_boots.json
 78a1d9cb3c57a5359ce9cae272f70b09a6a01218 assets/lotn/models/item/gi_half_mask.json
+8149764a74ee71c343ca8ed2b1a0a84dcef4376f assets/lotn/models/item/gi_half_mask_and_bandana.json
 6047385dfce3971d5c16d566cd6d4610558dff24 assets/lotn/models/item/gi_hood.json
 ae6656c8c03b3ff4e5cc3fe5c47a90f6f53606be assets/lotn/models/item/gi_pants.json
 586c7a1d0d5a2ac1c7d5204ff3e761dbbf2d893d assets/lotn/models/item/gi_torso.json
 54622d2b3f79ed408890d48f9dd3a1bdebb654ce assets/lotn/models/item/gi_torso_sleevless.json
+69b1aa7b610c010bfc2c2360dc75774717b9fa07 assets/lotn/models/item/gi_undershirt_icon.json
+baf11be1cdece5d89951010b845739c9b7a260d8 assets/lotn/models/item/gloves_icon.json
 079a9a89ab63b975741350094c52dd263be7d790 assets/lotn/models/item/headband_icon.json
 37ea3cb27828e9c3ab232c1794d44382956592cd assets/lotn/models/item/ink_well_0.json
 65a0fb2695f547024217ad2b6bc0581c686e36fb assets/lotn/models/item/ink_well_1.json
 47dcc130c143500f61119f10328b4cc49804e771 assets/lotn/models/item/ink_well_2.json
 ca92aebb4baf3b08f98f5681626ba9cd7d618721 assets/lotn/models/item/ninja_fabric.json
 47857bf3f4c6cbc81af6eb3136c54af65457f069 assets/lotn/models/item/ninja_handle.json
+15676b002a8da1de6267b9cb0de8ad383c06a0d7 assets/lotn/models/item/rope_icon.json
 456050c380e73d5ca4cae56118dd0412318345d6 assets/lotn/models/item/spinjitzu_scroll.json

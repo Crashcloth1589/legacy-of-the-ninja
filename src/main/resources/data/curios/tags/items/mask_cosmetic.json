@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "lotn:headband_icon"
+    "lotn:headband_icon",
+    "lotn:gi_half_mask_and_bandana"
   ]
 }
